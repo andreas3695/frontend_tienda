@@ -1,0 +1,17 @@
+.panel { display: flex; min-height: 100vh; }
+.panel-menu { width: 230px; flex-shrink: 0; background: #1E223D; color: #E6D5B7; display: flex; flex-direction: column; gap: 24px; padding: 24px 14px; position: sticky; top: 0; height: 100vh; box-sizing: border-box; }
+.panel-marca { font-size: 18px; font-weight: 700; padding: 0 10px; }
+.panel-menu nav { display: flex; flex-direction: column; gap: 4px; }
+.panel-menu nav a { display: flex; align-items: center; gap: 10px; padding: 11px 12px; border-radius: 8px; color: inherit; text-decoration: none; }
+.panel-menu nav a:hover { background: rgba(255,255,255,.08); }
+.panel-menu nav a.active { background: #E6D5B7; color: #1E223D; font-weight: 600; }
+.panel-usuario { margin-top: auto; display: flex; flex-direction: column; gap: 10px; font-size: 14px; }
+.panel-usuario button { background: none; border: 1px solid #E6D5B7; color: inherit; border-radius: 8px; padding: 9px; cursor: pointer; }
+.panel-contenido { flex: 1; min-width: 0; }
+.panel .carrito-volver, .panel .catalogo-boton-carrito { display: none; }
+.error-campo { color: #b91c1c; }
+@media (max-width: 800px) {
+  .panel { flex-direction: column; }
+  .panel-menu { width: 100%; height: auto; position: static; gap: 12px; padding: 14px; }
+  .panel-menu nav { flex-direction: row; flex-wrap: wrap; }
+}
