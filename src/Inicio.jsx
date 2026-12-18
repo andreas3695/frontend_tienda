@@ -36,7 +36,7 @@ const preguntasFrecuentes = [
 ];
 // Pon aquí la ruta de tu foto, por ejemplo '/sobrenosotros.jpg'.
 // Si la dejas vacía, se muestra un icono en su lugar.
-const imagenSobreNosotros = "../public/icono.jpg";
+const imagenSobreNosotros = "/icono.jpg";
 const valoresSVR = [
   {
     titulo: "Calidad",
