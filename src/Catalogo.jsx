@@ -23,6 +23,7 @@ import MiniCarrito from "./MiniCarrito.jsx";
 import { obtenerProductos } from "./api.js";
 
 const API = import.meta.env.VITE_API_URL || "";
+const fotoURL = (foto) => `${API}/fotos/${foto}`;
 
 const formularioVacio = {
   nombre: "",
@@ -421,7 +422,7 @@ export default function Catalogo({
                     <div key={producto.id} className="catalogo-tarjeta">
                       <div className="catalogo-imagen">
                         {imagenUrl ? (
-                          <img src={imagenUrl} alt={producto.nombre} />
+                          <img src={fotoURL(imagenUrl)} alt={producto.nombre} />
                         ) : (
                           obtenerIcono(producto)
                         )}
